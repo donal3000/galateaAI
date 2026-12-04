@@ -38,3 +38,14 @@ Die Live-Veröffentlichung und der tatsächlich ausgelieferte Commit sind zum Ze
 ## Wiederherstellung
 
 Die zehn neuen Webdateien gezielt entfernen und die sechs Navigationen sowie `sitemap.xml` aus dem Basiscommit wiederherstellen. Keine anderen Seiten oder Assets ersetzen. Veröffentlichung und Wiederherstellung führt ausschließlich der Orchestrator nach dem vorgesehenen Verfahren aus.
+
+
+## Nachtrag: vier freigegebene Forschungsarbeiten
+
+Basis dieses Nachtrags: `ffdbb1424f846590924d96aa5b05ebb89f961d56`. Ergänzt werden ausschließlich Receding Horizon Re-Ordering (2024), Low-Cost Evolution (2018), Room-by-Room Coverage (2017) und Multirobot Coverage Search (2016). Fast Task-Sequence Allocation (2013) ist ausdrücklich ausgeschlossen. NZZ, IEE, die sechs bisherigen Forschungsarbeiten, Navigation, Schriften und Consent bleiben erhalten.
+
+Vier neue konkrete Bilder: zwei Originalabbildungen aus den Papers von 2024 und 2016 sowie zwei unterschiedliche iRobot-RoomsSeg-Abbildungen aus dem zugehörigen IEEE-Spectrum-Bericht. Das Bild beim 2018-Beitrag ist ausdrücklich als Themenbild von 2017 gekennzeichnet, nicht als Abbildung des Artikels. Die Bilder sind mit Herkunft/Copyright beschriftet; eine gesonderte allgemeine iRobot-Nachnutzungslizenz wurde nicht gefunden. Das 2024-Paper trägt ©2023 IEEE; das 2016-Paper ©2015 Wiley Periodicals, Inc.
+
+Bei 2024 und 2016 führen PDF-Schaltflächen auf bestätigte Original-PDFs. Für 2018 wird der offizielle Wiley-Volltext verlinkt; bei 2017 die offizielle IEEE-Artikelseite. Für diese beiden wird keine bestätigte PDF-Downloadfunktion behauptet. Keine vollständigen Forschungs-PDFs werden neu gehostet. Local-AI-Manuskript weiterhin ohne Bild und Download.
+
+Gezielte Prüfung und unabhängige Abnahme des Nachtrags erfolgen vor dem Push. Liveprüfung dieses Nachtrags steht noch aus.
